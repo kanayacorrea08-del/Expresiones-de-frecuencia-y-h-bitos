@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OVA · Unidad 1: My Routine · Guía 3 · Expresiones de frecuencia y hábitos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'Poppins',sans-serif}
+    .sidebar-link{transition:all .3s;border-left:4px solid transparent}
+    .sidebar-link.active,.sidebar-link:hover{background:#e6f4ea;color:#166534;border-left-color:#22c55e}
+    .content-pane{display:none;animation:fadeIn .5s ease-in-out}
+    .content-pane.active{display:block}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    .quiz-option:hover{background:#f0fdf4}
+    .quiz-option.selected{background:#dcfce7;border-color:#22c55e}
+    table.freq{border-collapse:collapse;width:100%}
+    table.freq th,table.freq td{border:1px solid #e2e8f0;padding:.6rem;text-align:center}
+    table.freq th{background:#f8fafc}
+  </style>
+</head>
+<body class="bg-slate-50">
+  <div class="flex min-h-screen">
+    <!-- Sidebar (exact same sections as RED.html structure) -->
+    <aside class="w-64 bg-white shadow-lg flex-shrink-0 hidden md:flex md:flex-col">
+      <div class="p-6 bg-green-800 text-white">
+        <h1 class="text-xl font-bold text-center leading-tight">OVA: Recurso Educativo Digital</h1>
+        <p class="text-green-200 text-center text-sm mt-1">Unidad 1: My Routine · Guía 3</p>
+        <p class="text-green-100 text-center text-xs">Tema: Expresiones de frecuencia y hábitos</p>
+      </div>
+      <nav class="mt-6 flex-1">
+        <a href="#" class="sidebar-link active flex items-center py-3 px-6 font-medium text-slate-700" data-target="introduccion"><span class="mr-3 text-xl">🚀</span>Introducción</a>
+        <a href="#" class="sidebar-link flex items-center py-3 px-6 font-medium text-slate-700" data-target="objetivos"><span class="mr-3 text-xl">🎯</span>Objetivos</a>
+        <a href="#" class="sidebar-link flex items-center py-3 px-6 font-medium text-slate-700" data-target="fundamentos"><span class="mr-3 text-xl">📚</span>Fundamentos</a>
+        <a href="#" class="sidebar-link flex items-center py-3 px-6 font-medium text-slate-700" data-target="tipos"><span class="mr-3 text-xl">🛠️</span>Tipos y Herramientas</a>
+        <a href="#" class="sidebar-link flex items-center py-3 px-6 font-medium text-slate-700" data-target="beneficios"><span class="mr-3 text-xl">🌟</span>Beneficios</a>
+        <a href="#" class="sidebar-link flex items-center py-3 px-6 font-medium text-slate-700" data-target="actividades"><span class="mr-3 text-xl">✍️</span>Actividades</a>
+        <a href="#" class="sidebar-link flex items-center py-3 px-6 font-medium text-slate-700" data-target="evaluacion"><span class="mr-3 text-xl">✔️</span>Evaluación</a>
+        <a href="#" class="sidebar-link flex items-center py-3 px-6 font-medium text-slate-700" data-target="lecturas"><span class="mr-3 text-xl">📖</span>Lecturas</a>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="flex-1 p-4 sm:p-6 md:p-10 bg-gray-50">
+      <!-- Mobile -->
+      <div class="md:hidden mb-6">
+        <h1 class="text-xl font-bold text-green-800">Unidad 1: My Routine · Guía 3</h1>
+        <select id="mobile-nav" class="w-full mt-2 p-2 border rounded-md bg-white shadow-sm">
+          <option value="introduccion">🚀 Introducción</option>
+          <option value="objetivos">🎯 Objetivos</option>
+          <option value="fundamentos">📚 Fundamentos</option>
+          <option value="tipos">🛠️ Tipos y Herramientas</option>
+          <option value="beneficios">🌟 Beneficios</option>
+          <option value="actividades">✍️ Actividades</option>
+          <option value="evaluacion">✔️ Evaluación</option>
+          <option value="lecturas">📖 Lecturas</option>
+        </select>
+      </div>
+
+      <!-- Introducción -->
+      <section id="introduccion" class="content-pane active">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-4">Introducción</h2>
+        <div class="bg-white p-6 rounded-lg shadow-sm text-slate-700 leading-relaxed">
+          <p>Comunicar hábitos y rutinas en inglés no solo es útil para interactuar en situaciones cotidianas, sino que también es una habilidad clave en entornos académicos y laborales vinculados a la tecnología. En el desarrollo de software, la programación web o la gestión de proyectos, es común describir con precisión la frecuencia de tareas, reuniones o procesos, ya sea al documentar avances, coordinar entregas o compartir flujos de trabajo con colegas y clientes internacionales.</p>
+          <p class="mt-3">Las expresiones de frecuencia como <em>always</em> (siempre), <em>usually</em> (usualmente), <em>sometimes</em> (a veces), <em>rarely</em> (rara vez) y <em>never</em> (nunca) permiten detallar con exactitud la periodicidad de una acción, aportando claridad y profesionalismo a la comunicación. En esta guía, aprenderás no solo a reconocer y utilizar estas expresiones, sino también a colocarlas correctamente en las oraciones con presente simple, reforzando el vocabulario técnico adquirido previamente. Esto te ayudará a describir tus hábitos y rutinas de manera coherente, integrando un lenguaje preciso que responda a las demandas comunicativas de tu campo profesional.</p>
+          <div class="mt-6 p-4 bg-green-50 border-l-4 border-green-500 rounded-r-lg">
+            <p class="text-green-800">Contexto local (Berástegui, Lorica, Sahagún): “We usually have stand-up at 8:30 a.m. in Sahagún”, “I sometimes study at the library in Berástegui”, “I always check my email before class in Lorica”.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Objetivos -->
+      <section id="objetivos" class="content-pane">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-6">Objetivos</h2>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <p class="text-slate-700">Reconocer y utilizar adecuadamente expresiones de frecuencia en inglés para describir hábitos y rutinas diarias en contextos personales, académicos y laborales, aplicando el presente simple con coherencia gramatical y vocabulario específico del área técnica.</p>
+        </div>
+      </section>
+
+      <!-- Fundamentos -->
+      <section id="fundamentos" class="content-pane">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-6">Fundamentos</h2>
+        <div class="space-y-6 text-slate-700 leading-relaxed">
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-xl font-bold text-green-700 mb-2">¿Qué son las expresiones de frecuencia?</h3>
+            <p>Son palabras o frases que indican la regularidad con la que ocurre una acción. Se usan con el presente simple para describir hábitos.</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-xl font-bold text-green-700 mb-2">Expresiones comunes y frecuencia estimada</h3>
+            <div class="overflow-x-auto">
+              <table class="freq">
+                <thead><tr><th>Expresión</th><th>Traducción</th><th>Frecuencia estimada</th></tr></thead>
+                <tbody>
+                  <tr><td>Always</td><td>Siempre</td><td>100%</td></tr>
+                  <tr><td>Usually</td><td>Usualmente</td><td>80–90%</td></tr>
+                  <tr><td>Often</td><td>A menudo</td><td>≈70%</td></tr>
+                  <tr><td>Sometimes</td><td>A veces</td><td>≈50%</td></tr>
+                  <tr><td>Rarely</td><td>Rara vez</td><td>≈20%</td></tr>
+                  <tr><td>Never</td><td>Nunca</td><td>0%</td></tr>
+                  <tr><td>Every day/week/month</td><td>Todos los días/semanas/meses</td><td>Variable</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-xl font-bold text-green-700 mb-2">Posición en la oración</h3>
+            <ul class="list-disc list-inside space-y-1">
+              <li><strong>Antes del verbo principal:</strong> <em>I usually go to bed at 10 p.m.</em></li>
+              <li><strong>Después del verbo “to be”:</strong> <em>She is always late.</em></li>
+              <li><strong>Frecuencia específica:</strong> <em>They have meetings every Monday.</em></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tipos y Herramientas (adaptado al tema) -->
+      <section id="tipos" class="content-pane">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-6">Tipos y Herramientas</h2>
+        <p class="text-slate-700 mb-4">Herramientas para practicar expresiones de frecuencia y presente simple:</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+            <p class="text-4xl">🎧</p>
+            <p class="font-bold mt-2">Pronunciación</p>
+            <p class="text-sm text-green-700">Cambridge Dictionary (audios)</p>
+          </div>
+          <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+            <p class="text-4xl">🎬</p>
+            <p class="font-bold mt-2">Video explicativo</p>
+            <p class="text-sm text-green-700">HeyGen (avatar docente)</p>
+          </div>
+          <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+            <p class="text-4xl">🧠</p>
+            <p class="font-bold mt-2">Quizzes</p>
+            <p class="text-sm text-green-700">H5P / Quizizz</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Beneficios (contextualizados) -->
+      <section id="beneficios" class="content-pane">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-6">Beneficios</h2>
+        <div class="grid md:grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-xl font-bold text-green-700 mb-2">Para estudiantes</h3>
+            <ul class="list-disc list-inside space-y-1 text-slate-700">
+              <li>Comunicación precisa de hábitos y horarios.</li>
+              <li>Mejor desempeño en entrevistas y reuniones.</li>
+              <li>Confianza al interactuar con equipos internacionales.</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-xl font-bold text-green-700 mb-2">Para docentes</h3>
+            <ul class="list-disc list-inside space-y-1 text-slate-700">
+              <li>Seguimiento claro de rutinas académicas.</li>
+              <li>Instrumentos de evaluación más objetivos.</li>
+              <li>Facilita la integración con contenidos técnicos.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividades -->
+      <section id="actividades" class="content-pane">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-6">Actividades</h2>
+        <!-- A1 -->
+        <div class="bg-white p-6 rounded-lg shadow-md mb-8">
+          <h3 class="text-xl font-bold text-green-700 mb-2">Actividad 1. Clasificación de frecuencia</h3>
+          <p class="text-slate-700 mb-3">Ordena de mayor a menor frecuencia.</p>
+          <div id="rank" class="grid md:grid-cols-5 gap-3"></div>
+          <button id="rank-submit" class="mt-4 bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700">Verificar</button>
+          <div id="rank-result" class="mt-3 font-medium"></div>
+        </div>
+        <!-- A2 -->
+        <div class="bg-white p-6 rounded-lg shadow-md mb-8">
+          <h3 class="text-xl font-bold text-green-700 mb-2">Actividad 2. Completa las oraciones</h3>
+          <p class="text-slate-700 mb-3">Usa: <em>always, usually, sometimes, rarely, never</em>.</p>
+          <div id="fillins" class="space-y-3"></div>
+          <button id="fillins-submit" class="mt-4 bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700">Verificar</button>
+          <div id="fillins-result" class="mt-3 font-medium"></div>
+        </div>
+        <!-- A3 -->
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <h3 class="text-xl font-bold text-green-700 mb-2">Actividad 3. Redacción breve: “My Daily Habits”</h3>
+          <p class="text-slate-700 mb-3">Escribe 6–8 oraciones en presente simple con al menos 4 expresiones de frecuencia. Usa el contexto de tu municipio (Berástegui, Lorica o Sahagún) si lo deseas.</p>
+          <textarea id="writing" rows="6" class="w-full p-3 border rounded-md" placeholder="I always..., I usually..., Sometimes I..."></textarea>
+          <div class="text-right mt-2 text-sm text-slate-500"><span id="wcount">0</span> caracteres</div>
+        </div>
+      </section>
+
+      <!-- Evaluación -->
+      <section id="evaluacion" class="content-pane">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-6">Evaluación</h2>
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <p class="text-slate-700 mb-3">Cuestionario de opción múltiple · 10 preguntas</p>
+          <div id="quiz10"></div>
+          <button id="quiz10-submit" class="mt-4 bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700">Enviar</button>
+          <div id="quiz10-result" class="mt-3 text-lg font-bold"></div>
+        </div>
+      </section>
+
+      <!-- Lecturas -->
+      <section id="lecturas" class="content-pane">
+        <h2 class="text-2xl sm:text-3xl font-bold text-green-800 mb-6">Lecturas</h2>
+        <ul class="space-y-3 text-slate-700">
+          <li>BBC Learning English. (s.f.). <em>Grammar – How often?</em> https://www.bbc.co.uk/learningenglish</li>
+          <li>British Council. (s.f.). <em>Learn English – Adverbs of Frequency</em>. https://learnenglish.britishcouncil.org</li>
+          <li>Flores Kastanis, P. (2016). <em>English 1</em> (2.ª ed.). Editorial Trillas. Cap. 1.</li>
+          <li>Murphy, R. (2019). <em>Essential Grammar in Use</em> (4th ed.). Cambridge University Press.</li>
+          <li>Universidad del Valle. (2022). <em>Manual básico de gramática inglesa para principiantes</em>. Cap. 3.</li>
+        </ul>
+      </section>
+
+      <footer class="mt-12 pt-6 border-t-2 border-slate-200 text-center">
+        <p class="text-slate-600 font-medium">Programa: Técnico Profesional en Programación Web · Curso: Inglés Técnico I</p>
+        <p class="text-green-800 font-bold text-lg">Unidad 1: My Routine · Expresiones de frecuencia y hábitos</p>
+        <p class="text-slate-500 text-sm">© 2025</p>
+      </footer>
+    </main>
+  </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const sidebarLinks = document.querySelectorAll('.sidebar-link');
+  const panes = document.querySelectorAll('.content-pane');
+  const mobileNav = document.getElementById('mobile-nav');
+  function switchPane(id){
+    panes.forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    sidebarLinks.forEach(l => l.classList.toggle('active', l.dataset.target===id));
+    if (mobileNav && mobileNav.value !== id) mobileNav.value = id;
+  }
+  sidebarLinks.forEach(link => link.addEventListener('click', e => {e.preventDefault(); switchPane(link.dataset.target);}));
+  if (mobileNav){ mobileNav.addEventListener('change', e => switchPane(e.target.value)); }
+
+  // A1: Ranking (order most->least frequent)
+  const rankWords = ["always","usually","sometimes","rarely","never"];
+  const rankEl = document.getElementById('rank');
+  if (rankEl){
+    rankWords
+      .map(w => ({w, id: Math.random().toString(36).slice(2)}))
+      .sort(()=>Math.random()-0.5)
+      .forEach(obj => {
+        const wrap = document.createElement('div');
+        wrap.className = "p-3 border rounded-md bg-white";
+        wrap.innerHTML = `<p class="font-medium mb-2">${obj.w}</p>
+          <select class="rank-select w-full p-2 border rounded-md">
+            <option value="">Posición…</option>
+            <option value="1">1 (más frecuente)</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5 (menos frecuente)</option>
+          </select>`;
+        rankEl.appendChild(wrap);
+      });
+    const btn = document.getElementById('rank-submit');
+    if (btn){
+      btn.addEventListener('click', ()=>{
+        const selects = Array.from(document.querySelectorAll('.rank-select'));
+        const chosen = selects.map((s,i)=>({word: rankEl.children[i].querySelector('p').textContent, pos: s.value}));
+        const expected = {always:"1", usually:"2", sometimes:"3", rarely:"4", never:"5"};
+        let ok = 0;
+        chosen.forEach(c => { if (expected[c.word]===c.pos) ok++; });
+        const out = document.getElementById('rank-result');
+        out.textContent = `Coincidencias correctas: ${ok} de 5.`;
+        out.className = ok===5 ? 'mt-3 font-medium text-green-700':'mt-3 font-medium text-red-700';
+      });
+    }
+  }
+
+  // A2: Fill-ins
+  const fillData = [
+    {q:"I ______ check my email before class.", a:["always","usually","sometimes","rarely","never"]},
+    {q:"She ______ goes to the office on Mondays.", a:["always","usually","sometimes","rarely","never"]},
+    {q:"They ______ play video games in the morning.", a:["always","usually","sometimes","rarely","never"]},
+    {q:"We ______ write reports in the evening.", a:["always","usually","sometimes","rarely","never"]},
+    {q:"He ______ takes a shower at night.", a:["always","usually","sometimes","rarely","never"]},
+  ];
+  const fillEl = document.getElementById('fillins');
+  if (fillEl){
+    fillData.forEach((item, idx)=>{
+      const row = document.createElement('div');
+      row.className = "p-3 border rounded-md";
+      row.innerHTML = `<label class="block mb-1">${idx+1}. ${item.q}</label>
+        <input class="fill-input w-full p-2 border rounded-md" data-answers='${JSON.stringify(item.a)}' placeholder="Escribe: always / usually / sometimes / rarely / never">`;
+      fillEl.appendChild(row);
+    });
+    const btn2 = document.getElementById('fillins-submit');
+    if (btn2){
+      btn2.addEventListener('click', ()=>{
+        let ok=0;
+        document.querySelectorAll('.fill-input').forEach(inp=>{
+          const answers = JSON.parse(inp.dataset.answers);
+          const val = inp.value.trim().toLowerCase();
+          const match = answers.some(a => a.toLowerCase()===val);
+          if (match){ ok++; inp.classList.add('border-green-500'); inp.classList.remove('border-red-500'); }
+          else { inp.classList.add('border-red-500'); inp.classList.remove('border-green-500'); }
+        });
+        const out = document.getElementById('fillins-result');
+        out.textContent = `Respuestas válidas: ${ok} de ${fillData.length}.`;
+        out.className = ok===fillData.length ? 'mt-3 font-medium text-green-700':'mt-3 font-medium text-red-700';
+      });
+    }
+  }
+
+  // Writing counter
+  const writing = document.getElementById('writing');
+  const wcount = document.getElementById('wcount');
+  if (writing && wcount){ writing.addEventListener('input', ()=> wcount.textContent = writing.value.length); }
+
+  // Evaluation quiz (10 questions)
+  const quiz10Data = [
+    {q:'What does the sentence "He always drinks coffee in the morning" mean?', o:["He drinks coffee only on weekends.","He rarely drinks coffee.","He drinks coffee every morning.","He never drinks coffee."], a:"He drinks coffee every morning."},
+    {q:"Choose the sentence that correctly uses an expression of frequency:", o:["I check sometimes my email in the afternoon.","Sometimes I checks my email.","I sometimes check my email.","I checking sometimes my email."], a:"I sometimes check my email."},
+    {q:"Which expression of frequency indicates the lowest frequency?", o:["Always","Usually","Sometimes","Never"], a:"Never"},
+    {q:"Complete the sentence: She ______ goes to bed early.", o:["rarely","always","sometimes","All of the above can be correct, depending on the meaning."], a:"All of the above can be correct, depending on the meaning."},
+    {q:"What is the correct order from most frequent to least frequent?", o:["Never – Rarely – Usually – Always","Always – Sometimes – Usually – Never","Always – Usually – Sometimes – Rarely – Never","Sometimes – Always – Rarely – Never"], a:"Always – Usually – Sometimes – Rarely – Never"},
+    {q:"Which sentence is grammatically correct?", o:["They usually wakes up at 6 a.m.","He never forgets his password.","I always eating at noon.","She do sometimes her homework."], a:"He never forgets his password."},
+    {q:'What does "rarely" mean?', o:["All the time","Most of the time","Not very often","Every day"], a:"Not very often"},
+    {q:"Identify the sentence with incorrect word order:", o:["I always arrive on time.","She never skips breakfast.","Usually we eat lunch at noon.","He sometimes plays video games."], a:"Usually we eat lunch at noon."},
+    {q:"Complete the sentence: They ______ forget to save their work.", o:["usually","never","rarely","sometimes"], a:"never"},
+    {q:"Which of these sentences expresses a habit?", o:["I will check my code tomorrow.","He is coding now.","She always checks her syntax.","I was debugging the program."], a:"She always checks her syntax."}
+  ];
+  const quiz10El = document.getElementById('quiz10');
+  if (quiz10El){
+    quiz10Data.forEach((item, idx) => {
+      const block = document.createElement('div'); block.className="mb-6";
+      block.innerHTML = `<p class="font-semibold mb-2">${idx+1}. ${item.q}</p>`;
+      const options = document.createElement('div'); options.className="space-y-2";
+      item.o.forEach(opt => {
+        const el = document.createElement('div');
+        el.className = 'quiz-option p-3 border-2 border-slate-200 rounded-lg cursor-pointer';
+        el.textContent = opt;
+        el.addEventListener('click', () => {
+          block.querySelectorAll('.quiz-option').forEach(e => e.classList.remove('selected'));
+          el.classList.add('selected');
+        });
+        options.appendChild(el);
+      });
+      block.appendChild(options);
+      quiz10El.appendChild(block);
+    });
+    const btn3 = document.getElementById('quiz10-submit');
+    if (btn3){
+      btn3.addEventListener('click', ()=>{
+        let score=0;
+        const questions = quiz10El.querySelectorAll('.mb-6');
+        questions.forEach((q,i)=>{
+          const sel = q.querySelector('.quiz-option.selected');
+          if (sel && sel.textContent === quiz10Data[i].a) score++;
+        });
+        const r = document.getElementById('quiz10-result');
+        r.textContent = `Puntaje final: ${score} de ${quiz10Data.length}.`;
+        r.className = score/quiz10Data.length>=0.7 ? 'mt-3 text-lg font-bold text-green-700':'mt-3 text-lg font-bold text-red-700';
+      });
+    }
+  }
+});
+</script>
+</body>
+</html>
